@@ -1,1 +1,2 @@
+*/5 * * * * /home/kutay_korum/kulup-sunucu/duyuru.sh
 -rwxr-xr-x 1 kutay_korum kutay_korum 539 Dec 17 21:48 duyuru.sh
