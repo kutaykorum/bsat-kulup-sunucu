@@ -1,0 +1,2 @@
+drwxrwxr-x 2 kutay_korum kulup 4096 Dec 17 21:10 /srv/kulup
+kulup:x:1001:kutay_korum
