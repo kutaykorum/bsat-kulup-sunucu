@@ -1,0 +1,4 @@
+20 Aralık: Linux temel komutlar atölyesi, B blok 204
+24 Aralık: Git ve GitHub ekip çalışması semineri
+28 Aralık: Dönem sonu kulüp buluşması ve kahve
+30 Aralık: Yeni yıl öncesi mini CTF etkinliği
